@@ -2,7 +2,7 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 # System Design (with diagrams)
 
-> The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc). Builds a shared mental model so teammates and reviewers can follow your design.
+> TinyLines Design Doc: https://docs.google.com/document/d/1pPdiDSetis3yFe8tUgrDAbFqmtobNAEKGOIvgRKbJ8o/edit?usp=sharing
 
 ## Big picture
 ### Components
