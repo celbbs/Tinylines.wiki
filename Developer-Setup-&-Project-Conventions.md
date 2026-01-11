@@ -12,16 +12,16 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
+- Runtime(s): Flutter SDK (includes Dart)
+- Package manager(s): pub (via Flutter)
 - Database(s): TBD
 - Tooling (Docker/Make/etc.): TBD
 
 ## Clone and setup
 ```bash
-git clone TBD
-cd TBD
-TBD
+git clone https://github.com/celbbs/Tinylines.git
+cd Tinylines
+flutter pub get
 ```
 
 ## Environment variables
