@@ -14,11 +14,11 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 - Primary channel: Discord
 - Response expectations: At least 3x a week, preferably every other day
 - Meeting cadence: TBD
-- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
+- Decision capture: All decisions recorded in the wiki Decision Log.
 
 ## Coding Standards
 - Languages & style guides: Flutter/Dart
-- Formatting: TBD
+- Formatting: Dart style guide.
 - Linting: TBD
 - Commenting & documentation: TBD
 - Static analysis: TBD
@@ -26,13 +26,13 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 ## Testing Plan & How to Run Tests
 ### What we test
 - Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
+- Integration tests: Feature flows like “add journal entry,” “cloud sync,” “on this day” logic
+- Manual checks / smoke tests: App launch, navigation, offline/online sync.
 
 ### Test data
-- Seed data strategy: TBD
+- Seed data strategy: Include sample journal entries in a JSON fixture for dev/test environments.
 - Fixtures strategy: TBD
-- Sensitive data policy: TBD
+- Sensitive data policy: No real user data, only test data in repo.
 
 ### How to run tests
 ```bash
