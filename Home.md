@@ -6,12 +6,8 @@ This wiki is for the TinyLines application.
   <tr>
     <td>
 
-## Tips that keep wikis useful:
-- One-page "Start Here" stays current; everything else hangs off it.
-- Owners + "Last updated" at the top of each page.
-- Link to single source of truth (boards, repos, dashboards) – don't duplicate anything.
-- Short ADRs, often – Architecture Decision Records (ADRs) tiny notes that capture an important technical decision, the context, and the consequences. 5–10 minutes each saves hours later.
-- Links to demo scripts – double as acceptance tests and presentation prep.
+## About TinyLines:
+Frequent personal journaling supports emotional well being, mindfulness, and routine awareness, yet many individuals lack the time or motivation to maintain traditional journaling habits. Existing journaling tools often require too much effort, leading users to abandon the habit. TinyLines is a mobile application designed to remove these barriers by offering a fast, minimal effort journaling approach that supports short text entries, mood tracking, and optional photo memories. The system incorporates features such as daily reminders and an “On This Day” view to promote consistency and user reflection. Design considerations and technologies are discussed in this document, including data models, notification scheduling, and user centered interfaces that encourage frequent engagement without overwhelming the user.
 
     </td>
     <td align="right">
