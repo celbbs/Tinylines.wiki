@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: TBD | Last updated: 2026-01-09 by Celia Babbs | Status: Draft_
 
 # Project Overview & Goals
 
