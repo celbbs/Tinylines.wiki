@@ -24,7 +24,7 @@ Use a simple diagram that communicates the main parts and how they talk.
 
 ```mermaid
 flowchart LR
-  User --> Flutter App [Flutter UI]
+  User --> Flutter App
   FlutterApp --> Local Storage
   FlutterApp --> Cloud DB / Backend API
   CloudDB --> FlutterApp
