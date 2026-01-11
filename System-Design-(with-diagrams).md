@@ -24,10 +24,10 @@ Use a simple diagram that communicates the main parts and how they talk.
 
 ```mermaid
 flowchart LR
-  User --> Flutter App
-  Flutter App --> Local Storage
-  Flutter App --> Cloud DB / Backend API
-  CloudDB --> Flutter App
+  User --> FlutterApp[Flutter App]
+  FlutterApp --> LocalStorage[Local Storage]
+  FlutterApp --> CloudDB[Cloud DB / Backend API]
+  CloudDB --> FlutterApp
 ```
 
 ## Key assumptions
