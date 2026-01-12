@@ -2,8 +2,8 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 # Team Standards for Development
 
-- A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
-  - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
+- A concise summary of the most important working rules for our team, especially as they apply to development.
+  - Team Communication Standards – Concise summary of 461 policy. 
   - Coding Standards – language/style guides, linting, formatting, comments, etc.
   - Testing Plan & How to Run Tests – What you test (unit, integration, manual checks), test data, and how to run everything.
   - Branching & Release – git flow, versioning, tagging, release checklist.
