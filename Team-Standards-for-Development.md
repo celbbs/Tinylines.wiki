@@ -13,7 +13,7 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 ## Team Communication Standards (461 policy summary)
 - Primary channel: Discord
 - Response expectations: At least 3x a week, preferably every other day
-- Meeting cadence: TBD
+- Meeting cadence: Weekly, asynchronous check-ins via Discord.
 - Decision capture: All decisions recorded in the wiki Decision Log.
 
 ## Coding Standards
@@ -25,7 +25,7 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ## Testing Plan & How to Run Tests
 ### What we test
-- Unit tests: TBD
+- Unit tests: Any isolated, functional unit of code.
 - Integration tests: Feature flows like “add journal entry,” “cloud sync,” “on this day” logic
 - Manual checks / smoke tests: App launch, navigation, offline/online sync.
 
@@ -47,9 +47,9 @@ TBD
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
-- Versioning/tagging: TBD
+- Branch model (e.g., trunk-based or GitFlow): trunk-based. Primary repository lives in "main" trunk while individual changes are made in either developer-specific branches or in feature specific branches.
+- Branch naming: `feature/the-feature-being-worked-on` or `dev/myname`
+- Versioning/tagging: None at this time.
 - Release checklist:
   - [ ] Build
   - [ ] Lint/format
@@ -58,10 +58,10 @@ TBD
   - [ ] Release notes updated
 
 ## Coding Review
-- PR required: TBD
-- Required approvals: TBD
+- PR required: Yes
+- Required approvals: At least one approval from a member of the development team
 - Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: TBD
+- When pair-programming is used: As needed
 
 ## CI/CD
 - Pipeline triggers: TBD
