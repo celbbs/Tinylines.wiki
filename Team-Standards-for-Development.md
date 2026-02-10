@@ -57,6 +57,8 @@ TBD
   - [ ] Demo script updated
   - [ ] Release notes updated
 
+See [[Branching Strategy]] for more details.
+
 ## Coding Review
 - PR required: Yes
 - Required approvals: At least one approval from a member of the development team
