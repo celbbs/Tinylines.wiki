@@ -131,15 +131,12 @@ eventLoader: (day) {
 ## Why This Design
 
 ### One entry per day
-Enforcing a single entry per date keeps the data model simple and directly supports the "tiny line" concept. The date-based `id` (`YYYY-MM-DD`) is both the file name and the primary key, making lookups trivial.
+Enforcing a single entry per date keeps the data model simple and directly supports the minimalist concept. The date-based `id` (`YYYY-MM-DD`) is both the file name and the primary key, making lookups trivial.
 
 ### Dual-file storage (`.md` + `.json`)
 - The `.md` file makes entry content **human-readable** directly on the filesystem
 - The `.json` file stores **structured metadata** (timestamps, image path) that is machine-readable
 - This separation makes future migration to cloud storage easier: content and metadata can be synced independently
-
-### Provider pattern (not BLoC or Riverpod)
-Provider with `ChangeNotifier` was chosen for its simplicity and the team's familiarity with it. It provides reactive UI updates without the boilerplate of BLoC or the newer paradigm shift of Riverpod. For an app of this scope, it is the right level of complexity.
 
 ### Local-first
 No network dependency means the app works offline by default. Firebase sync is planned as an additive layer — entries always save locally first.
