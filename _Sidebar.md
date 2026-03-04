@@ -3,7 +3,7 @@
 ## Start Here
 - [Home](<Home>)
 
-## Required
+## Existing Pages
 - [Project Overview & Goals](<Project Overview & Goals>)
 - [Team Standards for Development](<Team Standards for Development>)
 - [Requirements & Scope](<Requirements & Scope>)
@@ -18,7 +18,7 @@
 - [FAQ](<FAQ>)
 - [Glossary](<Glossary>)
 
-## Recommended
+## Recommended/TBD
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
 - [Risk Register & Mitigations](<Risk Register & Mitigations>)
