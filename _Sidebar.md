@@ -15,6 +15,7 @@
 - [Data Model & Schemas](<Data Model & Schemas>)
 - [How it Works](<How it Works>)
 - [FAQ](<FAQ>)
+- [Glossary](<Glossary>)
 
 ## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
@@ -34,5 +35,4 @@
 - [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>)
 - [Handoff & Future Work](<Handoff & Future Work>)
 - [Licenses & Credits](<Licenses & Credits>)
-- [Glossary](<Glossary>)
 - [Release Notes / Changelog](<Release Notes - Changelog>)
