@@ -13,6 +13,7 @@
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
 - [Data Model & Schemas](<Data Model & Schemas>)
+- [How it Works](<How it Works>)
 - [FAQ](<FAQ>)
 
 ## Recommended
@@ -29,7 +30,6 @@
 - [Demo Scripts](<Demo Scripts>)
 - [Deployment Guide](<Deployment Guide>)
 - [User Guide](<User Guide>)
-- [How it Works](<How it Works>)
 - [Ethics, Accessibility, & Inclusive Design](<Ethics, Accessibility, & Inclusive Design>)
 - [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>)
 - [Handoff & Future Work](<Handoff & Future Work>)
