@@ -15,7 +15,7 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
   - A one-page summary of the app, who benefits, and what “success” looks like.
 - [Team Standards for Development](<Team Standards for Development>)
   - A concise summary of the most important working rules for our team, especially as they apply to development. Should cover:
-    - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
+    - Team Communication Standards – Concise summary of 461 course policy.
     - Coding Standards – language/style guides, linting, formatting, comments, etc.
     - Testing Plan & How to Run Tests – What you test (unit, integration, manual checks), test data, and how to run everything.
     - Branching & Release – git flow, versioning, tagging, release checklist.
@@ -32,9 +32,9 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
   - For each milestone: what’s new, how to try it, and known issues.
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-  - Limits of the current build, “if we had two more weeks,” and tips for the next team.
+  - Limits of the current build, “if we had two more weeks,” etc.
 
-## Recommended pages
+## Recommended/TBD pages
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
 - [User Guide](<User Guide>) – user guide and walkthrough.
 - [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
