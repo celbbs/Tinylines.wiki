@@ -12,6 +12,7 @@
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
+- [FAQ](<FAQ>)
 
 ## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
@@ -35,4 +36,3 @@
 - [Licenses & Credits](<Licenses & Credits>)
 - [Glossary](<Glossary>)
 - [Release Notes / Changelog](<Release Notes - Changelog>)
-- [FAQ](<FAQ>)
