@@ -12,6 +12,7 @@
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
+- [Data Model & Schemas](<Data Model & Schemas>)
 - [FAQ](<FAQ>)
 
 ## Recommended
@@ -21,7 +22,6 @@
 - [Data, Security, and Ethics](<Data, Security, and Ethics>)
 - [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 - [API Spec](<API Spec>)
-- [Data Model & Schemas](<Data Model & Schemas>)
 - [UI / UX](<UI - UX>)
 - [Observability](<Observability>)
 - [Security & Privacy](<Security & Privacy>)
