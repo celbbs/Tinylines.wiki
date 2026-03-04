@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-12 | Status: Draft_
+_Owner: TBD | Last updated: 2026-03-04 | Status: Draft_
 
 # Start Here
 This wiki is for the TinyLines application.
@@ -10,7 +10,7 @@ This wiki is for the TinyLines application.
 Frequent personal journaling supports emotional well being, mindfulness, and routine awareness, yet many individuals lack the time or motivation to maintain traditional journaling habits. Existing journaling tools often require too much effort, leading users to abandon the habit. TinyLines is a mobile application designed to remove these barriers by offering a fast, minimal effort journaling approach that supports short text entries, mood tracking, and optional photo memories. The system incorporates features such as daily reminders and an “On This Day” view to promote consistency and user reflection. Design considerations and technologies are discussed in this document, including data models, notification scheduling, and user centered interfaces that encourage frequent engagement without overwhelming the user.
 
 
-## Required wiki pages
+## Wiki pages
 - [Project Overview & Goals](<Project Overview & Goals>)
   - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
 - [Team Standards for Development](<Team Standards for Development>)
@@ -42,6 +42,14 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [FAQ](<FAQ>) – The beginnings of a knowledge base.
 
 ## Demo checklist (definition of success)
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
+- [ ] User can register a new account with email and password
+- [ ] User can sign in to an existing account
+- [x] User can create a journal entry for today
+- [x] User can attach a photo to a journal entry
+- [x] Entry is saved and appears in the Recent Entries list
+- [x] Calendar shows dots on days with entries
+- [x] Tapping a past date opens that day's entry
+- [x] On This Day screen shows past entries for today's date
+- [x] Settings page opens and notification toggle works
+- [x] Daily reminder notification is scheduled
+- [ ] User can sign out
