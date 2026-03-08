@@ -6,11 +6,9 @@ _Owner: TBD | Last updated: 2026-03-07 | Status: Draft_
 User walkthrough and operating instructions.
 
 ## Getting started
-- 1. Creating Your Account 
-When you open TinyLines for the first time, you will see the sign in screen.
+- When you open TinyLines for the first time, you will see the sign in screen.
 
-- 2. Signing In
- If you already have a TinyLines account, here is how to sign in:
+- If you already have a TinyLines account, here is how to sign in:
 Open the TinyLines app.
 Enter your email address.
 Enter your password. Tap the eye icon to show or hide your password.
