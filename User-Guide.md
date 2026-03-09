@@ -6,14 +6,17 @@ _Owner: TBD | Last updated: 2026-03-07 | Status: Draft_
 User walkthrough and operating instructions.
 
 ## Getting started
-- When you open TinyLines for the first time, you will see the sign in screen.
-
-- If you already have a TinyLines account, here is how to sign in:
+- When you open TinyLines for the first time, you will see the sign-in screen. If you do not already have an account, you will need to create one before using the app.
+Follow these steps to create your account:
 Open the TinyLines app.
-Enter your email address.
-Enter your password. Tap the eye icon to show or hide your password.
-Tap Continue.
-You will be taken to your home screen.
+On the sign-in screen, tap Create Account.
+Enter a valid email address that you would like to associate with your TinyLines account.
+Enter a password that meets the app’s security requirements.
+Confirm your password if prompted.
+Tap Create Account.
+Once your account is successfully created, you will automatically be signed in and taken to the Home Screen, where you can begin writing your first journal entry.
+Note: Your account is securely stored using Firebase Authentication. Your journal entries will be saved to your account and will remain available whenever you sign in again.
+
 
 
 ## Key workflows
@@ -67,7 +70,25 @@ To turn reminders back on, toggle the switch back to on.
 Note: You may be asked to allow notifications the first time you open the app. Tap Allow to enable reminders.
 
 - 9. Settings
- The Settings page lets you customize your experience in the app. To open Settings, tap the gear icon in the top left corner of the home screen.
+The Settings page allows you to customize how TinyLines behaves and manage your account preferences.
+To open the Settings page:
+Tap the gear icon in the top left corner of the Home Screen.
+From the Settings page, you can adjust the following options:
+Daily Reminder Settings
+You can enable or disable notifications that remind you to write your daily journal entry.
+Toggle Reminders Enabled to turn notifications on or off.
+
+Tap Reminder Time to change the time when the daily reminder will appear.
+
+Tutorial
+If you would like to review how TinyLines works, you can access the tutorial again from the Settings page.
+Tap View Tutorial.
+The tutorial screens will guide you through the main features of the app.
+App Preferences
+Additional settings may include visual or usability preferences such as theme options or display settings depending on the version of the app.
+Account Management
+The Settings page also allows you to manage your account, including signing out of the application.
+Any changes made in Settings are saved automatically and will remain active the next time you open the app.
 
 - 10. Signing Out 
 To sign out of your TinyLines account:
