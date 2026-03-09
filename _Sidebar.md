@@ -12,7 +12,6 @@
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-- [Deployment Guide](<Deployment Guide>)
 - [User Guide](<User Guide>)
 - [Ethics, Accessibility, & Inclusive Design](<Ethics, Accessibility, & Inclusive Design>)
 - [Data Model & Schemas](<Data Model & Schemas>)
@@ -21,6 +20,7 @@
 - [Glossary](<Glossary>)
 
 ## Recommended/TBD
+- [Deployment Guide](<Deployment Guide>)
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
 - [Risk Register & Mitigations](<Risk Register & Mitigations>)
