@@ -71,18 +71,17 @@ To turn reminders back on, toggle the switch back to on.
 Note: You may be asked to allow notifications the first time you open the app. Tap Allow to enable reminders.
 
 - Settings
-The Settings page allows you to customize how TinyLines behaves and manage your account preferences.
+- The Settings page allows you to customize how TinyLines behaves and manage your account preferences.
 To open the Settings page:
 Tap the gear icon in the top left corner of the Home Screen.
 From the Settings page, you can adjust the following options:
 Daily Reminder Settings
 You can enable or disable notifications that remind you to write your daily journal entry.
 Toggle Reminders Enabled to turn notifications on or off.
-
 Tap Reminder Time to change the time when the daily reminder will appear.
 
 - Tutorial
-If you would like to review how TinyLines works, you can access the tutorial again from the Settings page.
+- If you would like to review how TinyLines works, you can access the tutorial again from the Settings page.
 Tap View Tutorial.
 The tutorial screens will guide you through the main features of the app.
 App Preferences
@@ -92,7 +91,7 @@ The Settings page also allows you to manage your account, including signing out 
 Any changes made in Settings are saved automatically and will remain active the next time you open the app.
 
 - Signing Out 
-To sign out of your TinyLines account:
+- To sign out of your TinyLines account:
 Tap the gear icon in the top left corner of the home screen to open Settings.
 Scroll down to the Account section.
 Tap Sign Out.
