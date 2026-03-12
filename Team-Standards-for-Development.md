@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-12 | Status: Draft_
+_Owner: TBD | Last updated: 2026-03-11 | Status: Alpha_
 
 # Team Standards for Development
 
@@ -19,9 +19,9 @@ _Owner: TBD | Last updated: 2026-01-12 | Status: Draft_
 ## Coding Standards
 - Languages & style guides: Flutter/Dart
 - Formatting: Dart style guide.
-- Linting: TBD
-- Commenting & documentation: TBD
-- Static analysis: TBD
+- Linting: none
+- Commenting & documentation: no strict requirement for docstrings, but inline comments to give "why" explanations where useful
+- Static analysis: none
 
 ## Testing Plan & How to Run Tests
 ### What we test
@@ -30,32 +30,18 @@ _Owner: TBD | Last updated: 2026-01-12 | Status: Draft_
 - Manual checks / smoke tests: App launch, navigation, offline/online sync.
 
 ### Test data
-- Seed data strategy: Include sample journal entries in a JSON fixture for dev/test environments.
-- Fixtures strategy: TBD
-- Sensitive data policy: No real user data, only test data in repo.
+No dev or test environment as it is overkill for the Firebase setup. Local tests rely on mocked and stubbed dependencies.
 
 ### How to run tests
+Change into the `Tinylines/` directory, then:
 ```bash
-# unit
-TBD
-
-# integration
-TBD
-
-# full suite
-TBD
+flutter test
 ```
+This command will run the entire test suite. Add the `--verbose` tag if needed. 
 
 ## Branching & Release
 - Branch model (e.g., trunk-based or GitFlow): trunk-based. Primary repository lives in "main" trunk while individual changes are made in either developer-specific branches or in feature specific branches.
 - Branch naming: `feature/the-feature-being-worked-on` or `dev/myname`
-- Versioning/tagging: None at this time.
-- Release checklist:
-  - [ ] Build
-  - [ ] Lint/format
-  - [ ] Test suite
-  - [ ] Demo script updated
-  - [ ] Release notes updated
 
 See [[Branching Strategy]] for more details.
 
@@ -63,11 +49,7 @@ See [[Branching Strategy]] for more details.
 - PR required: Yes
 - Required approvals: At least one approval from a member of the development team
 - Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: As needed
 
 ## CI/CD
-- Pipeline triggers: TBD
-- Stages: build → lint → test → package → deploy (if any)
-- Environments: dev/staging/prod (if any)
-- Ownership: TBD
+None at this time.
 
