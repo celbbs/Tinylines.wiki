@@ -138,14 +138,9 @@ Enforcing a single entry per date keeps the data model simple and directly suppo
 - The `.json` file stores **structured metadata** (timestamps, image path) that is machine-readable
 - This separation makes future migration to cloud storage easier: content and metadata can be synced independently
 
-### Local-first
-No network dependency means the app works offline by default. Firebase sync is planned as an additive layer — entries always save locally first.
-
 ---
 
 ## Further Reading
 
-- [System Design (with diagrams)](<System Design-(with-diagrams)>) — component diagram and data flow overview
-- [Decision Log (short design notes)](<Decision-Log-(short-design-notes)>) — audit trail of key design decisions
 - [Data Model & Schemas](<Data-Model-&-Schemas>) — entity field definitions and storage format details
 
