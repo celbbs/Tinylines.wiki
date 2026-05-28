@@ -10,12 +10,12 @@
 - [System Design (with diagrams)](<System Design (with diagrams)>)
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-- [User Guide](<User Guide>)
 - [Ethics, Accessibility, & Inclusive Design](<Ethics, Accessibility, & Inclusive Design>)
 - [Data Model & Schemas](<Data Model & Schemas>)
 - [How it Works](<How it Works>)
-- [FAQ](<FAQ>)
 - [Glossary](<Glossary>)
+- [FAQ](<FAQ>)
+- [User Guide](<User Guide>)
 
 ## Recommended/TBD
 - [Deployment Guide](<Deployment Guide>)
