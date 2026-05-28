@@ -33,11 +33,17 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Handoff, Reflection, and Future Work](https://github.com/celbbs/Tinylines/wiki/Handoff,%20Reflection,%20and%20Future%20Work)
   - Limits of the current build, "if we had two more weeks," etc.
 - [Ethics, Accessibility, & Inclusive Design](https://github.com/celbbs/Tinylines/wiki/Ethics,%20Accessibility,%20&%20Inclusive%20Design)
+  - Our approach to building responsibly: privacy considerations, accessible UI patterns, and inclusive design decisions.
 - [Data Model & Schemas](https://github.com/celbbs/Tinylines/wiki/Data%20Model%20&%20Schemas)
+  - Firestore collections, document schemas, field types, and how local storage maps to the cloud data model.
 - [How it Works](https://github.com/celbbs/Tinylines/wiki/How%20it%20Works)
+  - A plain-language walkthrough of the app's core flows: auth, entry creation, photo handling, sync, and notifications.
 - [Glossary](https://github.com/celbbs/Tinylines/wiki/Glossary)
+  - Definitions for key terms used across the codebase and documentation.
 - [FAQ](https://github.com/celbbs/Tinylines/wiki/FAQ)
+  - Common questions about setup, usage, and known limitations.
 - [User Guide](https://github.com/celbbs/Tinylines/wiki/User%20Guide)
+  - Step-by-step instructions for end users: creating entries, attaching photos, managing settings, and more.
 
 ## TBD pages
 - [Decision Log (short design notes)](<Decision Log (short design notes)>) – small entries with: the question, options, the choice, and why (date + owner).
