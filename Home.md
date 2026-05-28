@@ -16,10 +16,10 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Project Overview & Goals](<Project Overview & Goals>)
   - A one-page summary of the app, who benefits, and what “success” looks like.
 - [Team Standards for Development](<Team Standards for Development>)
-  - A concise summary of the most important working rules for our team, especially as they apply to development. Should cover:
+  - A concise summary of the most important working rules for our team, especially as they apply to development. Covers:
     - Team Communication Standards – Concise summary of 461 course policy.
     - Coding Standards – language/style guides, linting, formatting, comments, etc.
-    - Testing Plan & How to Run Tests – What you test (unit, integration, manual checks), test data, and how to run everything.
+    - Testing Plan & How to Run Tests – What we test (unit, integration, manual checks), test data, and how to run everything.
     - Branching & Release – git flow, versioning, tagging, release checklist.
     - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
     - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
@@ -36,7 +36,7 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” etc.
 
-## Recommended/TBD pages
+## TBD pages
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
 - [User Guide](<User Guide>) – user guide and walkthrough.
 - [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
@@ -44,8 +44,8 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [FAQ](<FAQ>) – The beginnings of a knowledge base.
 
 ## Demo checklist (definition of success)
-- [ ] User can register a new account with email and password
-- [ ] User can sign in to an existing account
+- [x] User can register a new account with email and password
+- [] User can sign in to an existing account
 - [x] User can create a journal entry for today
 - [x] User can attach a photo to a journal entry
 - [x] Entry is saved and appears in the Recent Entries list
@@ -54,4 +54,4 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [x] On This Day screen shows past entries for today's date
 - [x] Settings page opens and notification toggle works
 - [x] Daily reminder notification is scheduled
-- [ ] User can sign out
+- [x] User can sign out
