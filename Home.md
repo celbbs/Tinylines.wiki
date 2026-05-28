@@ -53,8 +53,7 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 
 ## Demo checklist (definition of success)
 - [x] User can register a new account with email and password
-
-[] User can sign in to an existing account
+- [ ] User can sign in to an existing account
 - [x] User can create a journal entry for today
 - [x] User can attach a photo to a journal entry
 - [x] Entry is saved and appears in the Recent Entries list
