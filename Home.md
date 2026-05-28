@@ -30,6 +30,8 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Developer Setup & Project Conventions](https://github.com/celbbs/Tinylines/wiki/Developer%20Setup%20&%20Project%20Conventions)
   - Step-by-step: how to get the code, set it up, run it, and where things live in the repo.
   - For each milestone: what's new, how to try it, and known issues.
+- [Handoff, Reflection, and Future Work](https://github.com/celbbs/Tinylines/wiki/Handoff,%20Reflection,%20and%20Future%20Work)
+  - Limits of the current build, "if we had two more weeks," etc.
 - [Ethics, Accessibility, & Inclusive Design](https://github.com/celbbs/Tinylines/wiki/Ethics,%20Accessibility,%20&%20Inclusive%20Design)
 - [Data Model & Schemas](https://github.com/celbbs/Tinylines/wiki/Data%20Model%20&%20Schemas)
 - [How it Works](https://github.com/celbbs/Tinylines/wiki/How%20it%20Works)
@@ -41,7 +43,6 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Decision Log (short design notes)](<Decision Log (short design notes)>) – small entries with: the question, options, the choice, and why (date + owner).
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>) – for each milestone: what's new, how to try it, and known issues.
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
-- [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
 - [Licenses & Credits](<Licenses & Credits>) – third-party deps, licenses, attributions.
 - [Handoff, Reflection, and Future Work](https://github.com/celbbs/Tinylines/wiki/Handoff,%20Reflection,%20and%20Future%20Work)
   - Limits of the current build, "if we had two more weeks," etc.
