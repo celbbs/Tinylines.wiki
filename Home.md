@@ -44,8 +44,6 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>) – for each milestone: what's new, how to try it, and known issues.
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
 - [Licenses & Credits](<Licenses & Credits>) – third-party deps, licenses, attributions.
-- [Handoff, Reflection, and Future Work](https://github.com/celbbs/Tinylines/wiki/Handoff,%20Reflection,%20and%20Future%20Work)
-  - Limits of the current build, "if we had two more weeks," etc.
 
 ## Demo checklist (definition of success)
 - [x] User can register a new account with email and password
