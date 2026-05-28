@@ -33,6 +33,5 @@
 - [Meeting Notes & Decisions Log](<Meeting Notes & Decisions Log>)
 - [Demo Scripts](<Demo Scripts>)
 - [GenAI Usage Log & Citations](<GenAI Usage Log & Citations>)
-- [Handoff & Future Work](<Handoff & Future Work>)
 - [Licenses & Credits](<Licenses & Credits>)
 - [Release Notes / Changelog](<Release Notes - Changelog>)
