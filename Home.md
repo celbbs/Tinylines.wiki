@@ -13,9 +13,9 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
 
 
 ## Wiki pages
-- [Project Overview & Goals](<Project Overview & Goals>)
-  - A one-page summary of the app, who benefits, and what “success” looks like.
-- [Team Standards for Development](<Team Standards for Development>)
+- [Project Overview & Goals](https://github.com/celbbs/Tinylines/wiki/Project%20Overview%20&%20Goals)
+  - A one-page summary of the app, who benefits, and what "success" looks like.
+- [Team Standards for Development](https://github.com/celbbs/Tinylines/wiki/Team%20Standards%20for%20Development)
   - A concise summary of the most important working rules for our team, especially as they apply to development. Covers:
     - Team Communication Standards – Concise summary of 461 course policy.
     - Coding Standards – language/style guides, linting, formatting, comments, etc.
@@ -23,25 +23,31 @@ Frequent personal journaling supports emotional well being, mindfulness, and rou
     - Branching & Release – git flow, versioning, tagging, release checklist.
     - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
     - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
-- [Requirements & Scope](<Requirements & Scope>)
+- [Requirements & Scope](https://github.com/celbbs/Tinylines/wiki/Requirements%20&%20Scope)
   - Our key project requirements in condensed form. Includes any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc).
-- [System Design (with diagrams)](<System Design (with diagrams)>)
+- [System Design (with diagrams)](https://github.com/celbbs/Tinylines/wiki/System%20Design%20(with%20diagrams))
   - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc).
-- [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
+- [Developer Setup & Project Conventions](https://github.com/celbbs/Tinylines/wiki/Developer%20Setup%20&%20Project%20Conventions)
   - Step-by-step: how to get the code, set it up, run it, and where things live in the repo.
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
   - Small entries with: the question, options, the choice, and why (date + owner).
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
-  - For each milestone: what’s new, how to try it, and known issues.
-- [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-  - Limits of the current build, “if we had two more weeks,” etc.
+  - For each milestone: what's new, how to try it, and known issues.
+- [Handoff, Reflection, and Future Work](https://github.com/celbbs/Tinylines/wiki/Handoff,%20Reflection,%20and%20Future%20Work)
+  - Limits of the current build, "if we had two more weeks," etc.
+- [Ethics, Accessibility, & Inclusive Design](https://github.com/celbbs/Tinylines/wiki/Ethics,%20Accessibility,%20&%20Inclusive%20Design)
+- [Data Model & Schemas](https://github.com/celbbs/Tinylines/wiki/Data%20Model%20&%20Schemas)
+- [How it Works](https://github.com/celbbs/Tinylines/wiki/How%20it%20Works)
+- [Glossary](https://github.com/celbbs/Tinylines/wiki/Glossary)
+- [FAQ](https://github.com/celbbs/Tinylines/wiki/FAQ)
+- [User Guide](https://github.com/celbbs/Tinylines/wiki/User%20Guide)
 
 ## TBD pages
+- [Decision Log (short design notes)](<Decision Log (short design notes)>) – small entries with: the question, options, the choice, and why (date + owner).
+- [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>) – for each milestone: what's new, how to try it, and known issues.
 - [Demo Scripts](<Demo Scripts>) – step-by-step flows for sprint demos & final presentation.
-- [User Guide](<User Guide>) – user guide and walkthrough.
 - [Handoff & Future Work](<Handoff & Future Work>) – known gaps, next steps, wishlist, lessons learned.
 - [Licenses & Credits](<Licenses & Credits>) – third-party deps, licenses, attributions.
-- [FAQ](<FAQ>) – The beginnings of a knowledge base.
 
 ## Demo checklist (definition of success)
 - [x] User can register a new account with email and password
